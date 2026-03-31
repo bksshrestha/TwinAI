@@ -1,0 +1,23 @@
+install venv
+python3 -m venv venv
+
+
+activate venv
+
+source venv/bin/activate
+
+
+select intrepreter
+
+cmd+shift+p
+
+Python: Select intrepreter
+
+choose venv
+
+
+
+deactivate venv
+just type:
+
+deactivate 
